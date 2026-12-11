@@ -1,0 +1,15 @@
+# Build output
+target/
+*.log
+
+# Secrets and keystores
+.env
+*.key
+*.pem
+*.jks
+*.p12
+
+# Terraform state can contain passwords
+.terraform/
+*.tfstate*
+*.tfvars
